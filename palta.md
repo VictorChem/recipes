@@ -1,3 +1,6 @@
 # Palta
-## Ingrdients
+## Ingredients
+-Oil
+-Fibre
+-Seed
 ### Instructions
